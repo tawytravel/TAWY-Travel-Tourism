@@ -1,4 +1,4 @@
-# TAWY Travel & Tourism | تاوى للسفر والسياحة ✈️
+# Tawy Travel | تاوى للسفر ✈️
 
 **من دبي والإمارات إلى العالم — تاوى... اكتشف العالم**
 
@@ -6,9 +6,9 @@
 
 ## من نحن | About us
 
-تاوى للسفر والسياحة وكالة سفر مقرّها دبي، الإمارات العربية المتحدة، تساعدك على تخطيط رحلتك من حجز الطيران والفنادق إلى الباقات المتكاملة.
+تاوى وكالة سفر مقرّها دبي، الإمارات العربية المتحدة، تساعدك على تخطيط رحلتك من حجز الطيران والفنادق إلى الباقات المتكاملة.
 
-TAWY Travel & Tourism is a Dubai-based travel agency helping you plan your journey, from flights and hotels to complete travel packages.
+Tawy Travel is a Dubai-based travel agency helping you plan your journey, from flights and hotels to complete travel packages.
 
 ## خدماتنا | Our services
 
