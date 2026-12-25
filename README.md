@@ -23,8 +23,8 @@ TAWY Travel & Tourism is a Dubai-based travel agency helping you plan your journ
 ## تواصل معنا | Contact us
 
 - 📍 Dubai, United Arab Emirates | دبي، الإمارات العربية المتحدة
-- 💬 WhatsApp: [+971 50 561 1742](https://wa.me/971505611742)
+- 💬 WhatsApp: [+971 50 561 1742](https://wa.me/message/XNLYAQXBR2TLL1)
 - 📧 Email: [tawytravel@gmail.com](mailto:tawytravel@gmail.com)
-- 📸 Instagram: [@tawytravel](https://www.instagram.com/tawytravel)
-- 📌 Pinterest: [@tawytravel](https://www.pinterest.com/tawytravel)
-- 👍 Facebook: [Tawy Travel تاوى](https://www.facebook.com/search/top/?q=Tawy%20Travel%20%D8%AA%D8%A7%D9%88%D9%89)
+- 📸 Instagram: [@tawytravel](https://www.instagram.com/tawytravel?cnvx=d295OGxxcndwanYy)
+- 📌 Pinterest: [@tawytravel](https://pin.it/4NktxVLkM)
+- 👍 Facebook: [Tawy Travel تاوى](https://www.facebook.com/share/1HRStMognP/)
